@@ -1,0 +1,14 @@
+# Core (all stages)
+numpy
+pandas
+scipy
+h5py
+pytz
+pyyaml
+psutil
+
+# Heavy compute stages only (binned/prepared/psd/matched-filter).
+# The orchestration, ledger, multi-day parameter loading, and cross-nibble
+# combination all import and run WITHOUT this one, so `plan`, `status`,
+# `combine`, and selftest work on any box.
+pycbc
